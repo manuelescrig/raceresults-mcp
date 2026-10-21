@@ -2,7 +2,7 @@
 
 Live **MotoGP, Moto2 and Moto3** data for AI assistants: championship standings, race and sprint results, the season calendar with session times, rider profiles, live timing and news.
 
-It's a free, hosted [Model Context Protocol](https://modelcontextprotocol.io) server from **[Race Results](https://raceresultsapp.com)**, the MotoGP results and live timing app for iPhone. No account, no API key, nothing to install or run.
+It's a free, hosted [Model Context Protocol](https://modelcontextprotocol.io) server from **[Race Results](https://raceresultsapp.com/mcp-server)**, the MotoGP results and live timing app for iPhone. No account, no API key, nothing to install or run.
 
 ```
 https://raceresultsapp.com/mcp
