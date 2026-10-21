@@ -1,0 +1,15 @@
+{
+  "name": "motogp",
+  "description": "MotoGP, Moto2 and Moto3 data for Claude Code, from Race Results",
+  "owner": {
+    "name": "Manuel Escrig",
+    "url": "https://raceresultsapp.com"
+  },
+  "plugins": [
+    {
+      "name": "motogp",
+      "source": "./plugins/motogp",
+      "description": "Live MotoGP, Moto2 and Moto3 standings, results, calendar, riders, live timing and news"
+    }
+  ]
+}

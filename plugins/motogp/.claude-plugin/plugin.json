@@ -1,0 +1,21 @@
+{
+  "name": "motogp",
+  "version": "1.0.0",
+  "description": "Live MotoGP, Moto2 and Moto3 standings, results, calendar, riders, live timing and news, from Race Results",
+  "author": {
+    "name": "Manuel Escrig",
+    "url": "https://raceresultsapp.com"
+  },
+  "homepage": "https://raceresultsapp.com",
+  "repository": "https://github.com/manuelescrig/motogp-mcp",
+  "license": "MIT",
+  "keywords": [
+    "motogp",
+    "moto2",
+    "moto3",
+    "motorsport",
+    "racing",
+    "sports",
+    "mcp"
+  ]
+}

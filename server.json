@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.manuelescrig/motogp-mcp",
+  "title": "MotoGP (Race Results)",
+  "description": "Live MotoGP, Moto2 and Moto3 standings, results, calendar, riders, live timing and news.",
+  "repository": {
+    "url": "https://github.com/manuelescrig/motogp-mcp",
+    "source": "github"
+  },
+  "websiteUrl": "https://raceresultsapp.com",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://raceresultsapp.com/mcp"
+    }
+  ]
+}
