@@ -1,4 +1,4 @@
-# MotoGP MCP server
+# Race Results MCP server: MotoGP data for AI assistants
 
 Live **MotoGP, Moto2 and Moto3** data for AI assistants: championship standings, race and sprint results, the season calendar with session times, rider profiles, live timing and news.
 
@@ -33,7 +33,7 @@ Settings → Connectors → **Add custom connector**. Name it `MotoGP` and paste
 As a plugin, which also adds a skill that tells Claude when to use each tool:
 
 ```
-/plugin marketplace add manuelescrig/motogp-mcp
+/plugin marketplace add manuelescrig/raceresults-mcp
 /plugin install motogp@motogp
 ```
 
