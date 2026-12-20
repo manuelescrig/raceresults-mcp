@@ -8,6 +8,8 @@ It's a free, hosted [Model Context Protocol](https://modelcontextprotocol.io) se
 https://raceresultsapp.com/mcp
 ```
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-manuelescrig-raceresults-mcp-618b93c0/badge.svg)](https://www.tensorblock.co/mcp/servers/github-manuelescrig-raceresults-mcp-618b93c0)
+
 [![Install in Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/en/install-mcp?name=motogp&config=eyJ1cmwiOiAiaHR0cHM6Ly9yYWNlcmVzdWx0c2FwcC5jb20vbWNwIn0=)
 [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install_server-0098FF?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=motogp&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//raceresultsapp.com/mcp%22%7D)
 [![Get Race Results on the App Store](https://img.shields.io/badge/App_Store-Race_Results-black?logo=apple)](https://apps.apple.com/app/id6785385300)
